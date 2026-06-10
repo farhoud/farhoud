@@ -1,1 +1,38 @@
 @import "tailwindcss";
+
+@theme {
+  --color-background: #1a1b1e;
+  --color-foreground: #a9b1d6;
+
+  --color-primary: #7aa2f7;        /* ZSH blue — directory/prompt */
+  --color-primary-foreground: #1a1b1e;
+
+  --color-secondary: #bb9af7;      /* ZSH purple — git/special */
+  --color-secondary-foreground: #1a1b1e;
+
+  --color-muted: #565f89;
+  --color-muted-foreground: #a9b1d6;
+
+  --color-border: #3b3d57;
+
+  --radius: 0.5rem;
+
+  --color-highlight: #ff9e64;      /* ZSH orange — warnings/numbers */
+  --color-surface: #22232a;        /* slightly lighter than bg */
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: 'Inter', sans-serif;
+  }
+
+  .font-sarif {
+    font-family: 'Playfair Display', serif;
+  }
+}
